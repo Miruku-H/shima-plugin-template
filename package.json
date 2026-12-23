@@ -1,0 +1,12 @@
+{
+  "name": "shima-plugin-validate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "shima-plugin-validate": "./validate.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "local-progress",
+  "version": "1.0.0",
+  "minShimaVersion": "1.6.0",
+  "name": {
+    "zh": "本机进度",
+    "en": "Local progress"
+  },
+  "summary": {
+    "zh": "从自选 JSON 读取任务完成百分比",
+    "en": "Display task progress from a JSON file you choose"
+  },
+  "author": {
+    "name": "Shima"
+  },
+  "runtime": {
+    "kind": "local-json",
+    "source": 1,
+    "field": [
+      "task",
+      "progress"
+    ],
+    "min": 0,
+    "max": 100,
+    "unit": "%"
+  },
+  "slots": [
+    "expanded_card",
+    "right_split"
+  ],
+  "permissions": {
+    "actions": []
+  }
+}

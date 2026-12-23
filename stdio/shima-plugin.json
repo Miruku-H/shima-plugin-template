@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-stdio",
+  "version": "1.0.0",
+  "minShimaVersion": "1.6.0",
+  "name": {
+    "zh": "独立进程示例",
+    "en": "Companion example"
+  },
+  "summary": {
+    "zh": "演示握手",
+    "en": "Demonstrate the handshake"
+  },
+  "author": {
+    "name": "Shima"
+  },
+  "runtime": {
+    "kind": "stdio",
+    "protocolMajor": 1,
+    "entry": {
+      "win-x64": "demo.exe",
+      "win-arm64": "demo.exe"
+    }
+  },
+  "slots": [
+    "expanded_card",
+    "right_split"
+  ],
+  "permissions": {
+    "actions": []
+  }
+}

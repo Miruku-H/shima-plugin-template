@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-file",
+  "version": "1.0.0",
+  "minShimaVersion": "1.6.0",
+  "name": {
+    "zh": "快照示例",
+    "en": "Snapshot example"
+  },
+  "summary": {
+    "zh": "演示原子快照",
+    "en": "Publish one local snapshot"
+  },
+  "author": {
+    "name": "Shima"
+  },
+  "runtime": {
+    "kind": "file-snapshot",
+    "dataVersion": 1
+  },
+  "slots": [
+    "expanded_card",
+    "right_split"
+  ],
+  "permissions": {
+    "actions": []
+  }
+}
