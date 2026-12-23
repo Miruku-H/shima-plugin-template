@@ -1,0 +1,17 @@
+name: Template checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: node --test
+      - run: |
+          node validate.mjs shima-plugin.json example.json
+          python3 snapshot/write.py sample.json
+          node validate.mjs snapshot/shima-plugin.json sample.json
+          node validate.mjs stdio/shima-plugin.json

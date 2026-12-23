@@ -11,7 +11,7 @@ Choose Local progress under Plugins → Explore community and developer options.
 Node 22+ is only needed for the development command. Use `node validate.mjs` directly or run `npm link` here to expose `shima-plugin-validate`. 安装命令仅供开发使用，无需随 Shima 分发 Node。测试输出会替换目标文件，请用专用测试目录。
 
 ```sh
-node validate.mjs shima-plugin.json
+node validate.mjs shima-plugin.json example.json
 python snapshot/write.py sample.json
 shima-plugin-validate snapshot/shima-plugin.json sample.json --write test.json
 node validate.mjs stdio/shima-plugin.json
