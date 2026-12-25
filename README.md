@@ -10,11 +10,11 @@ Shima 2.0 includes five optional plugins, all off by default. Preview and enable
 
 ### 日语初学者注音 / Japanese Furigana
 
-给日语歌词标上假名或罗马音，方便跟唱。<br>Sing along to Japanese lyrics with kana or romaji readings.
+歌词附带罗马音时，可直接显示罗马音，或将其与原文对齐后标注假名。<br>When lyrics include romaji, show it directly or use it to add kana readings to the original lyrics.
 
 <p align="center">
-  <img src="images/zh/japanese-furigana.png" alt="日语歌词中，冬和寒的读音以绿色假名标出" width="380">
-  <img src="images/en/japanese-furigana.png" alt="Japanese lyrics with kana readings in green and an English translation below" width="380">
+  <img src="images/zh/japanese-furigana.png" alt="日语歌词示例，绿色假名标出冬（ふゆ）、寒（さむ）和溶（と）的读音" width="380">
+  <img src="images/en/japanese-furigana.png" alt="Japanese lyrics with green readings for 冬（ふゆ）, 寒（さむ） and 溶（と）, plus an English translation" width="380">
 </p>
 
 ### 内存清理 / Memory cleaner
