@@ -1,10 +1,63 @@
 # Shima plugin starter · 插件起步
 
-**本地进度 / Local progress** · Shima 1.6 开发版 / development build
+[直接试用「本机进度」社区模板 / Try the Local progress community template](#本机进度--local-progress)
 
-在「插件 → 探索社区与开发者选项」选择本机进度，选用 example.json 或自己的小文件。修改 task.progress 到 0–100 后以同目录临时文件替换原件。模板只能看到你分配的一个数据源编号，不能指定路径、执行脚本、联网或请求按钮。
+## 内置插件 / Built-in plugins
 
-Choose Local progress under Plugins → Explore community and developer options. Pick example.json or a local file of up to 64 KiB. Replace it atomically when task.progress changes. This template has a fixed numeric field, range and unit. Shima owns the file selection.
+[Shima](https://github.com/Miruku-H/Shima) 2.0 自带以下五款插件，默认关闭。打开 **设置 → 插件** 即可预览并按需启用。图中使用示例数据。
+
+Shima 2.0 includes five optional plugins, all off by default. Preview and enable them in **Settings → Plugins**. The previews use sample data.
+
+### 日语初学者注音 / Japanese Furigana
+
+给日语歌词标上假名或罗马音，方便跟唱。<br>Sing along to Japanese lyrics with kana or romaji readings.
+
+<p align="center">
+  <img src="images/zh/japanese-furigana.png" alt="日语歌词中，冬和寒的读音以绿色假名标出" width="380">
+  <img src="images/en/japanese-furigana.png" alt="Japanese lyrics with kana readings in green and an English translation below" width="380">
+</p>
+
+### 内存清理 / Memory cleaner
+
+在展开的时钟或独立卡片中查看内存占用，一键清理后台内存。<br>Check RAM usage and trim background memory from the expanded clock or a separate card.
+
+<p align="center">
+  <img src="images/zh/memory-cleaner.png" alt="时钟右侧显示内存占用率和清理按钮" width="380">
+  <img src="images/en/memory-cleaner.png" alt="Clock showing RAM usage and a Clean button" width="380">
+</p>
+
+### Codex 额度监控 / Codex quota monitor
+
+查看 Codex 在 5 小时和 7 天两个周期内的剩余额度和重置时间。<br>Check your remaining Codex quota and reset times for both the 5-hour and 7-day windows.
+
+<p align="center">
+  <img src="images/zh/codex-quota.png" alt="Codex 的 5 小时和 7 天额度分别剩余 74% 和 61%，下方显示重置时间" width="380">
+  <img src="images/en/codex-quota.png" alt="Codex shows 74% and 61% remaining in the 5-hour and 7-day windows, with reset times" width="380">
+</p>
+
+### 久坐提醒 / Break reminder
+
+自定休息间隔。离开电脑一段时间后，计时会自动清零。<br>Choose how often to take a break. The timer resets automatically after you step away.
+
+<p align="center">
+  <img src="images/zh/break-reminder.png" alt="已连续使用电脑 42 分钟，距离 50 分钟的休息提醒还有 8 分钟" width="380">
+  <img src="images/en/break-reminder.png" alt="Break timer at 42 of 50 minutes with a ten-minute snooze option" width="380">
+</p>
+
+### 待办与速记 / Todos &amp; Quick Notes
+
+在灵动岛上勾选待办、记下便签，内容在本机加密保存。<br>Check off tasks and jot down notes on the island. Shima encrypts both on your PC.
+
+<p align="center">
+  <img src="images/zh/quick-notes.png" alt="待办列表中已勾选一项，顶部可切换到便签" width="380">
+  <img src="images/en/quick-notes.png" alt="One of two tasks checked off, with a Notes tab above the list" width="380">
+</p>
+
+## 本机进度 / Local progress
+
+在「插件 → 探索社区与开发者选项」选择本机进度，选用 [example.json](example.json) 或自己的小文件。修改 task.progress 到 0–100 后以同目录临时文件替换原件。模板只能看到你分配的一个数据源编号，不能指定路径、执行脚本、联网或请求按钮。
+
+Choose Local progress under Plugins → Explore community and developer options. Pick [example.json](example.json) or a local file of up to 64 KiB. Replace it atomically when task.progress changes. This template has a fixed numeric field, range and unit. Shima owns the file selection.
 
 ## 本地校验 / Local validation
 
